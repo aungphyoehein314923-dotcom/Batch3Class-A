@@ -14,3 +14,11 @@ where quantity_ordered >3;
 
 /*reject without product_id*/
 insert into orders (quantity_ordered)values(2);
+
+select * from orders  where product_id =1 or product_id =2;
+
+select  * from orders where product_id in (1,2,5,;8);
+--limit row
+select * from orders order by order_date  desc limit 1 ;
+
+select product_id,SUM(quantity_ordered ) as total_unit_sold from orders group by orders.product_id ;
